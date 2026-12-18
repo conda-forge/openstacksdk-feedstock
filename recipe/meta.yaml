@@ -1,5 +1,5 @@
 {% set name = "openstacksdk" %}
-{% set version = "4.26.0" %}
+{% set version = "4.27.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/3f/9c/dd3ea500bfbad807ccd9fe508dda83c88f0de5eac27fcb24966f6993eac8/openstacksdk-{{ version }}.tar.gz
-  sha256: ab89b8a378af9ba74de87cf37c3f48219cdf4bf0189638a638eb0bd844888b0d
+  url: https://files.pythonhosted.org/packages/bc/c2/3f13394bb5fbc4b27af73cc1614f95d79f3ed52c8a5722fc80f4681a953a/openstacksdk-{{ version }}.tar.gz
+  sha256: b21cba1bd7d2981c7b18d7fc7d57b2e74d23ed3a6deea6d31a871336adef3b8d
 
 build:
   number: 0
